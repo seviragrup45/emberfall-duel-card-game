@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Duel — an elemental card duel</title>
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<main id="stage">
+  <header id="topbar">
+    <div class="brand"><span class="brand-mark">▲</span> EMBERFALL DUEL</div>
+    <div id="scorebar"></div>
+    <button id="rulesBtn" type="button">Rules (R)</button>
+  </header>
+
+  <section id="foeZone" aria-label="Opponent">
+    <div id="foePlate" class="plate"></div>
+    <div id="foeHand" class="hand foe-hand"></div>
+  </section>
+
+  <section id="arena" aria-label="Arena">
+    <div id="playedRow"></div>
+    <div id="banner"></div>
+    <div id="log" aria-live="polite"></div>
+  </section>
+
+  <section id="playerZone" aria-label="Your hand">
+    <div id="playerPlate" class="plate"></div>
+    <div id="playerHand" class="hand player-hand"></div>
+    <div id="actions">
+      <button id="endTurn" type="button">End turn ⏎</button>
+      <button id="restart" type="button">Restart</button>
+    </div>
+  </section>
+
+  <div id="overlay"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
